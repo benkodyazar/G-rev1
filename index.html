@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GPSYAzılım</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <section class="header">
+        <nav>
+            <a href="index.html"><img src="fotolar/logo.png"></a>
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="">AnaSayfa</a></li>
+                    <li><a href="">Servis</a></li>
+                    <li><a href="">Hakkında</a></li>
+                    <li><button>Giris</button></li>
+                    <li><button>Cıkıs</button></li>
+                    
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+        <div class="text-box">
+            <h1>BASİT WEB SİTESİ ÖRNEĞİ</h1>
+            <p>Lorem ipsum dolor sit amet consectetur,adipisicing elit. Alias consequatur error totam atque!</p>
+            <a href="" class="btn">Birlikte Büyüyelim</a>
+        </div>
+
+    </section>
+    
+    <section class="course">
+        <h1>Her zaman geliş</h1>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
+
+        <div class="row">
+            <div class="course-col">
+                <h3>Loremipsum(hover!)</h3>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Exercitationem, cupiditate voluptas sed corrupti velit assumenda quod laudantium, eveniet iste blanditiis eos ratione ab voluptatibus, omnis quos? Velit voluptatum a nisi est quisquam tempora possimus corrupti!</p>
+            </div>
+             <div class="course-col">
+                <h3>Loremipsum2(hover!)</h3>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Exercitationem, cupiditate voluptas sed corrupti velit assumenda quod laudantium, eveniet iste blanditiis eos ratione ab voluptatibus, omnis quos? Velit voluptatum a nisi est quisquam tempora possimus corrupti!</p>
+            </div>
+             <div class="course-col">
+                <h3>Loremipsum3(hover!)</h3>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Exercitationem, cupiditate voluptas sed corrupti velit assumenda quod laudantium, eveniet iste blanditiis eos ratione ab voluptatibus, omnis quos? Velit voluptatum a nisi est quisquam tempora possimus corrupti!</p>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="campus">
+        <h1>Lorem, ipsum dolor.</h1>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sit!</p>
+
+        <div class="row">
+            <div class="campus-col">
+                <img src="fotolar/london.png">
+                <div class="layer">
+                    <h3>BasitDetay(Hover!)</h3>
+                </div>
+            </div>
+            <div class="campus-col">
+                <img src="fotolar/newyork.png">
+                <div class="layer">
+                    <h3>BasitDetay(Hover!)</h3>
+                </div>
+            </div>
+            <div class="campus-col">
+                <img src="fotolar/washington.png">
+                <div class="layer">
+                    <h3>BasitDetay(Hover!)</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--örnek benzeri yıldızlı yapcam aksama devam (2 yorum yeterli))yıldızlı)-->
+
+     <section class="test">
+        <h1>Lorem, ipsum dolor.</h1>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+
+        <div class="row">
+            <div class="test-col">
+                <img src="fotolar/elonabi.jpg">
+                <div>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic corporis ducimus molestias.</p>
+                    <h3>Kullanci1</h3>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-o"></i>
+                </div>
+            </div>
+             <div class="test-col">
+                <img src="fotolar/elonabi.jpg">
+                <div>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic corporis ducimus molestias.</p>
+                    <h3>Kullanci2</h3>
+                     <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-half-o"></i>
+                    <i class="fa fa-star-half-o"></i>
+                </div>
+            </div>
+        </div>
+     </section>
+
+     <!--footer-->
+
+     <section class="call">
+        <h1>Lorem ipsum dolor sit amet consectetur.</h1>
+        <a href="" class="btn">İletişime Geçiniz</a>
+     </section>
+
+     <section class="footer">
+        <h4>Lorem, ipsum dolor.</h4>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.<br> Dignissimos voluptatum voluptas reprehenderit ab laborum et possimus ducimus, perspiciatis distinctio reiciendis?</p>
+        <div class="icons">
+            <i class="fa fa-facebook"></i>
+            <i class="fa fa-twitter"></i>
+            <i class="fa fa-instagram"></i>
+            <i class="fa fa-linkedin"></i>
+        </div>
+        <p>Burak Baliç tarafından yapıldı. <i class="fa fa-heart-o"></i></p>
+     </section>
+
+
+
+
+
+    <!--JavaScript kullandım toggle menu icin-->
+    <script>
+
+        var navLinks = document.getElementById("navLinks");
+
+        function showMenu(){
+            navLinks.style.right = "0";
+        }
+        function hideMenu(){
+            navLinks.style.right = "-200px";
+        }
+    </script>
+
+</body>
+</html>
